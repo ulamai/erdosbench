@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ErdosBench public smoke result",
+  "type": "object",
+  "required": [
+    "run_id",
+    "problem_id",
+    "number",
+    "title",
+    "attempt_author",
+    "verdict",
+    "confidence",
+    "result_summary",
+    "evidence",
+    "remaining_gaps",
+    "judging_notes"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string"
+    },
+    "problem_id": {
+      "type": "string"
+    },
+    "number": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "string"
+    },
+    "attempt_author": {
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "solved",
+        "partial_progress",
+        "counterexample_found",
+        "likely_false",
+        "literature_triage_only",
+        "no_progress"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "result_summary": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "remaining_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "judging_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
+

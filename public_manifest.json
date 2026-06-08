@@ -1,0 +1,51 @@
+{
+  "repository": "ulamai/erdosbench",
+  "public_release_boundary": "14 smoke problems only; no private/full corpus files; baseline reports are not included",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 67,
+      "sha256": "309a267605e163db88731e9f2fa20c570bb60315c1251abcd12576572ac44de0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "7a14d28ab61264512903f2f2849b54ee64742bb35a166db2a584b71f8e55ed7b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2426,
+      "sha256": "c10b812cbda898375a688c9cd505825ddb8700c5fbd029bc8b60e0ea6f14f4e6"
+    },
+    {
+      "path": "data/smoke_problems.jsonl",
+      "bytes": 6174,
+      "sha256": "4ddc70362589b384fa68a0d7503bd069558627626425b735f26cdeefb9969824"
+    },
+    {
+      "path": "docs/ErdosBench.pdf",
+      "bytes": 110998,
+      "sha256": "abe30e0bf91df38b405c8b519e0e023704d460c363b072efec3f4350a19d4521"
+    },
+    {
+      "path": "docs/ErdosBench.tex",
+      "bytes": 31022,
+      "sha256": "0852b024671e93481a4f2fc69adc1babd61da1da12753ca51e0c0b5d83f1f321"
+    },
+    {
+      "path": "schemas/smoke_result.schema.json",
+      "bytes": 1246,
+      "sha256": "a901ab049c17b9791945262b0e8e05112161dce2a4a3082a9820e6b38407efaf"
+    },
+    {
+      "path": "scripts/make_prompt.py",
+      "bytes": 1876,
+      "sha256": "5c007e33a8fd3fdd27f30bcbfa2de64981eb3d202f430e7b24596329539df206"
+    },
+    {
+      "path": "scripts/validate_results.py",
+      "bytes": 2909,
+      "sha256": "1579ad5959ccfff41275b8c14b0a4d0ab6129547db4231503c92531eeb21001f"
+    }
+  ]
+}
