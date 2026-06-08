@@ -1,6 +1,10 @@
 # ErdosBench Public Smoke Test
 
-This repository contains the public-source ErdosBench smoke test used in the June 2026 white paper.
+ErdosBench is a research-mathematics benchmark for evaluating whether AI systems can behave like useful mathematical research assistants: finding obstructions, applying known theorems, checking proof gaps, running finite experiments, and avoiding overclaimed novelty on Erdős-style candidate problems.
+
+Read the whitepaper: [ErdosBench: A Research-Mathematics Benchmark Built from Synthetic Erdős-Style Problems](docs/ErdosBench.pdf).
+
+This repository contains the public-source ErdosBench smoke test used in the June 2026 whitepaper.
 
 It intentionally includes only 14 public problem statements:
 
